@@ -1,0 +1,1 @@
+({writeFileSync:d,globSync:r,readFileSync:t}=require('fs'));f=r('/input/*')[0],$=s=>s.split('\t')[1].replace(/\d+/g,p=>p.padStart(99,0)),e=t(f,'utf8').split('\n');e.pop();d(f.replace(/in/g,'out'),e.sort((a,c)=>$(a)<$(c)?-1:$(a)>$(c)).join('\n')+'\n')
